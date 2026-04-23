@@ -1,0 +1,52 @@
+nav{
+ 
+background-color:darkgoldenrod;
+padding: 10px;
+text-align: center;
+}
+
+nav a {
+
+color: white;
+text-decoration: none;
+font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+margin-right: 15px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+h1{
+ 
+    font-family:Georgia, 'Times New Roman', Times, serif;
+
+}
+
+main {
+
+    text-align: center;
+    background-image: url("Fondo.jpg");
+    background-size: cover;
+     }
+
+table{
+
+display: flex;
+justify-content: center;
+}
+
+p{
+
+line-height: 5px;
+
+}
+
+footer {
+
+    background-color:black;
+    color: white;
+    text-align: center;
+    line-height: 5px;
+    padding: 5px;
+}
